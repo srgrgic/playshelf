@@ -1,0 +1,15 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "NewsInput",
+  "description": "Request body for POST /api/v1/news",
+  "type": "object",
+  "required": ["title", "content", "category_id"],
+  "additionalProperties": false,
+  "properties": {
+    "title": { "type": "string", "minLength": 1, "maxLength": 200 },
+    "summary": { "type": "string", "maxLength": 300 },
+    "content": { "type": "string", "minLength": 1 },
+    "category_id": { "type": "integer", "minimum": 1 },
+    "status": { "type": "string", "enum": ["draft", "published"] }
+  }
+}

@@ -1,2 +1,5 @@
 /vendor
 .env
+/public/uploads/*
+!/public/uploads/.htaccess
+/storage/cache/*

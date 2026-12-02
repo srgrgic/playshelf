@@ -1,4 +1,6 @@
 {
     "name": "sara/playshelf",
-    "require": {}
+    "require": {
+        "ezyang/htmlpurifier": "^4.19"
+    }
 }
